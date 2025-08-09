@@ -1,0 +1,11 @@
+diagseq seq_diagram:
+    block client
+    block store
+
+    client -> store
+    store -> client
+
+    client -> store labeled "place order"
+    store -> client labeled "works"
+
+    exec "seq_diagram_ver_1.png"
